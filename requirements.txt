@@ -1,0 +1,23 @@
+# TAT-Det detection benchmark dependencies
+# Ultralytics pinned to 8.4.30 (released 2026-03-26), the exact version used
+# for the detection experiments; see README section 1.
+ultralytics==8.4.30
+
+# NumPy 2.x is incompatible with the PyTorch build used in this study.
+numpy<2
+pyyaml>=5.3.1
+
+# PyTorch >= 2.4 with CUDA 12.4+ is required (RTX 4090).
+# ultralytics pulls torch automatically; for an explicit CUDA build use:
+#   pip install torch>=2.4 torchvision --index-url https://download.pytorch.org/whl/cu124
+#
+# Segmentation experiments use APRIL-MedSeg pinned at commit
+# 47d3e6708673976750ed7341bbb9826d83fca76b (2026-07-02), installed separately:
+#   git clone https://github.com/juntaoJianggavin/APRIL-MedSeg.git
+#   cd APRIL-MedSeg && git checkout 47d3e6708673976750ed7341bbb9826d83fca76b
+#   pip install -r requirements.txt && pip install -e .
+# See segmentation/README.md.
+#
+# Annotation / label-conversion tools (optional, not needed for training):
+# LabelMe pinned to 6.3.1 (2026-05-27, latest release before July 2026).
+#   pip install -r tools/requirements.txt

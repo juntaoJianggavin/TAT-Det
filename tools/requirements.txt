@@ -1,0 +1,6 @@
+# Annotation / label-conversion tools (not required for training).
+# LabelMe pinned to the latest release BEFORE July 2026:
+#   6.3.1  (2026-05-27)  <- pinned
+#   7.0.0  (2026-07-02)  <- first 7.x release, NOT used
+labelme==6.3.1
+Pillow>=9.0

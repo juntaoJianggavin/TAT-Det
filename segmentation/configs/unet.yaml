@@ -1,0 +1,45 @@
+# UNet baseline on TAT-Det (binary segmentation).
+# Framework: APRIL-MedSeg @ 47d3e6708673976750ed7341bbb9826d83fca76b (2026-07-02).
+# Paper Methods: 200 epochs, batch 8, AdamW lr=1e-4 wd=1e-4, cosine -> 1e-6,
+# compound CE(0.4) + Dice(0.6), input 256x256, AMP, deterministic seed 0.
+# Replace DATA_ROOT with the absolute path of the released TAT-Det directory,
+# or let segmentation/train_all.py resolve it from --data_root.
+model:
+  num_classes: 2
+  img_size: 256
+  architecture: unet
+  arch_params: {}
+
+data:
+  type: generic
+  img_size: 256
+  train_dir: DATA_ROOT/train/images
+  train_mask_dir: DATA_ROOT/train/masks
+  val_dir: DATA_ROOT/val/images
+  val_mask_dir: DATA_ROOT/val/masks
+  test_dir: DATA_ROOT/test/images
+  test_mask_dir: DATA_ROOT/test/masks
+
+training:
+  random_state: 0
+  deterministic: true
+  amp: true
+  epochs: 200
+  batch_size: 8
+  num_workers: 4
+  val_interval: 1
+  loss:
+    name: compound
+    params:
+      losses:
+        - name: ce
+          weight: 0.4
+        - name: dice
+          weight: 0.6
+  optimizer:
+    name: adamw
+    lr: 0.0001
+    weight_decay: 0.0001
+  scheduler:
+    name: cosine
+    min_lr: 0.000001

@@ -1,0 +1,12 @@
+# TAT-Det detection dataset configuration (Ultralytics YOLO format).
+# Replace DATA_ROOT with the absolute path of the released TAT-Det directory,
+# or let detection/train.py resolve it automatically from --data_root.
+path: DATA_ROOT
+train: train/images
+val: val/images
+test: test/images
+
+# One class: torsed testicular appendage.
+nc: 1
+names:
+  0: torsed_appendage

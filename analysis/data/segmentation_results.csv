@@ -1,0 +1,10 @@
+model,display,dice,iou,hd95,params_m,gflops,img_size
+unet,UNet,76.83,70.45,11.06,31.04,96.6,256
+attention_unet,Att-UNet,77.41,70.89,11.42,31.39,98.8,256
+unetpp,UNet++,76.54,69.84,12.60,9.05,59.9,256
+transunet,TransUNet,81.42,74.65,8.01,105.32,64.5,256
+swinunet,Swin-Unet,77.16,69.50,9.06,41.38,17.4,224
+lv_unet,LV-UNet,77.40,69.13,9.96,0.93,0.4,256
+rolling_unet,Rolling-UNet,78.61,71.94,9.42,1.78,4.2,256
+ukan,UKAN,78.18,71.07,10.31,25.36,13.8,256
+rwkv_unet,RWKV-UNet,82.26,78.61,7.16,17.13,29.2,256

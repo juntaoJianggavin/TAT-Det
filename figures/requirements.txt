@@ -1,0 +1,4 @@
+# Paper figure dependencies (statistics / visualization only).
+matplotlib>=3.7
+numpy<2
+Pillow>=9.0

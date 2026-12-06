@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Training outputs / checkpoints (large files, not versioned)
+runs/
+output/
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# Dataset (obtain separately, see README section 3)
+# root-level only: figures/data/ holds bundled reproducible aggregates and IS versioned
+/data/
+TAT-Det/
+APRIL-MedSeg/
+*.zip
+
+# Logs / caches
+*.log
+wandb/
+.cache/
+.DS_Store
+.idea/
+.vscode/
