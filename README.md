@@ -112,8 +112,8 @@ more than one split).
 
 ### Access
 
-The dataset is released under **CC BY 4.0** with additional Terms of Use and a
-**controlled-access** model (commercial use is not permitted):
+The dataset is released under **CC BY-NC 4.0** (non-commercial) with additional Terms of
+Use and a **controlled-access** model:
 
 - **General users:** email your research purpose and institutional ethics approval
   documentation to **juntaojiang@zju.edu.cn**; a secure access link is provided after
@@ -299,7 +299,7 @@ APRIL-MedSeg: https://github.com/juntaoJianggavin/APRIL-MedSeg (Apache-2.0).
 The benchmark, analysis and figure-generation code in this repository is released
 under the **MIT License** (see [`LICENSE`](LICENSE)).
 
-The TAT-Det dataset itself is distributed under **CC BY 4.0** with controlled access
-(commercial use is not permitted; see the Data Note for the full Terms of Use).
+The TAT-Det dataset itself is distributed under **CC BY-NC 4.0** (non-commercial) with
+controlled access (see the Data Note for the full Terms of Use).
 Upstream frameworks retain their own licenses (Ultralytics YOLO: AGPL-3.0;
 APRIL-MedSeg: Apache-2.0).
