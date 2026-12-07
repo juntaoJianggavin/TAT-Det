@@ -1,10 +1,7 @@
-# TAT-Det: Technical Validation Benchmarks
+# TAT-Det: A Dataset for Testicular Appendage Torsion Detection and Segmentation in Ultrasound Images
 
 Reproducible training / inference code for the **TAT-Det** dataset (testicular appendage
-torsion detection and segmentation in pediatric scrotal ultrasound), accompanying the
-GigaScience Data Note:
-
-> **TAT-Det: A Dataset for Testicular Appendage Torsion Detection and Segmentation in Ultrasound Images**
+torsion detection and segmentation in pediatric scrotal ultrasound).
 
 This repository contains the two benchmark suites reported in the paper:
 
